@@ -1,7 +1,13 @@
 import { NgModule } from '@angular/core';
 import { RouterModule, Routes } from '@angular/router';
+import { ListSuggestionComponent } from './list-suggestion/list-suggestion.component';
+import { HomeComponent } from './home/home.component';
 
-const routes: Routes = [];
+const routes: Routes = [
+  { path: 'home', component: HomeComponent },
+  { path: 'suggestion', component: ListSuggestionComponent },
+  { path: '', redirectTo: '/home', pathMatch: 'full' } // redirection par défaut
+];
 
 @NgModule({
   imports: [RouterModule.forRoot(routes)],

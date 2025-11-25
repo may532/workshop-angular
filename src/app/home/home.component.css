@@ -1,0 +1,79 @@
+h1 {
+  font-weight: 700 !important;
+  color: #2c3e50 !important;
+  text-align: center !important;
+  margin-bottom: 20px !important;
+}
+
+/* TABLE */
+table {
+  width: 100% !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
+  background: white !important;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1) !important;
+}
+
+thead th {
+  background: #2c3e50 !important;
+  color: white !important;
+  padding: 12px !important;
+  font-size: 15px !important;
+  text-transform: uppercase !important;
+}
+
+tbody tr:hover {
+  background: #f0f3f7 !important;
+  transition: 0.2s !important;
+}
+
+td {
+  padding: 12px !important;
+  font-size: 15px !important;
+}
+
+/* BADGE LIKE */
+.badge {
+  background: #3498db !important;
+  padding: 8px 12px !important;
+  border-radius: 8px !important;
+}
+
+/* BUTTONS */
+button.btn {
+  border-radius: 8px !important;
+  padding: 6px 12px !important;
+  font-weight: bold !important;
+}
+
+.btn-success {
+  background: #2ecc71 !important;
+  border: none !important;
+}
+
+.btn-warning {
+  background: #f1c40f !important;
+  border: none !important;
+  color: black !important;
+}
+
+.btn-danger {
+  background: #e74c3c !important;
+  border: none !important;
+}
+
+/* SAVE BUTTON */
+button.w-100 {
+  font-size: 18px !important;
+  padding: 12px !important;
+  border-radius: 10px !important;
+  background: #3498db !important;
+  color: white !important;
+}
+
+/* SEARCH INPUT */
+input.form-control {
+  border-radius: 8px !important;
+  border: 1px solid #ccc !important;
+  padding: 10px !important;
+}

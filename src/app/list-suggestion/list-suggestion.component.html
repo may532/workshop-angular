@@ -1,0 +1,21 @@
+
+<div class="row">
+<h2 class="text-center mb-4">Liste des suggestions</h2>
+<div class="col-12 mb-3">
+      <div class="input-group">
+        <span class="input-group-text"><i class="fas fa-search"></i></span>
+       <input type="text" class="form-control" placeholder="Search suggestions by title..." 
+             [(ngModel)]="searchTerm" (input)="onSearch(searchTerm)">
+    </div>
+    </div>
+<div class="card" style="width: 18rem;" *ngFor="let s of suggestions">
+  <div class="card-body">
+    <h5 class="card-title"> {{ s.title }} </h5>
+    <h6 class="card-subtitle mb-2 text-muted">{{s.category}}</h6>
+    <p class="card-text">{{s.description}}</p>
+     <div>
+              <button class="btn btn-sm btn-outline-primary me-2" type="button">Like</button>
+              <button class="btn btn-sm btn-outline-secondary" type="button">Ajouté a favoris</button>
+            </div>
+</div>
+</div>
